@@ -78,9 +78,11 @@ My goal is to develop practical defensive security skills and build a career in 
 - Developing detection and alert analysis skills using Microsoft Sentinel, KQL, and security event logs.
 - Exploring cloud security monitoring and defensive security automation.
 - Learning about AI/LLM security risks, including prompt injection and sensitive information disclosure.
+- * Strengthening practical SOC investigation and incident response skills through hands-on labs, including the TryHackMe SOC Level 1 path (in progress, top 15% globally)
 
 ## 📫 Connect With Me
 
 I'm interested in connecting with cybersecurity professionals, SOC analysts, cloud security engineers, and others working in defensive security.
 
 **LinkedIn:** https://www.linkedin.com/in/ciabeysinghe/
+**TryHackMe:** https://tryhackme.com/p/chanuka.abeysinghe
