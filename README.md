@@ -37,6 +37,7 @@ My goal is to develop practical defensive security skills and build a career in 
 
 - **Microsoft Certified: Security Operations Analyst Associate (SC-200)**
 - **ISC2 Certified in Cybersecurity (CC)**
+- **TryHackMe – SOC Level 1 Path (Completed)**
 - **Cisco Networking Academy – Ethical Hacker**
 - **Securiti AI – AI Governance Certification**
 
@@ -72,9 +73,14 @@ My goal is to develop practical defensive security skills and build a career in 
 **Security Research Tools**
 - Burp Suite, Nmap, httpx, Nuclei, Amass, Subfinder
 
+**Hands-On Labs**
+TryHackMe – SOC Level 1 Path (Completed)
+- Practiced alert triage, phishing analysis, Windows event log investigation, and network traffic analysis
+- Worked through SIEM-based investigations using Splunk and Elastic
+  
 ## 🔭 Currently Working On
 
-- Strengthening practical SOC investigation and incident response skills through hands-on labs and TryHackMe.
+- Building practical SOC investigation skills through hands-on labs (completed the TryHackMe SOC Level 1 path)
 - Developing detection and alert analysis skills using Microsoft Sentinel, KQL, and security event logs.
 - Exploring cloud security monitoring and defensive security automation.
 - Learning about AI/LLM security risks, including prompt injection and sensitive information disclosure.
