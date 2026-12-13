@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Chanuka
 
-I'm a **2nd-Year Computer Science undergraduate majoring in Cyber Security at Edith Cowan University (ECU), Sri Lanka**, with a focus on **Security Operations (SOC), Blue Teaming, and Cloud Security**.
+I'm a **2nd-Year final semester Computer Science undergraduate majoring in Cyber Security at Edith Cowan University (ECU), Sri Lanka**, with a focus on **Security Operations (SOC), Blue Teaming, and Cloud Security**.
 
 I'm **Microsoft SC-200 certified** and enjoy building hands-on security projects involving SIEM monitoring, threat detection, incident triage, and security automation.
 
