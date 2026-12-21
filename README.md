@@ -83,8 +83,7 @@ TryHackMe – SOC Level 1 Path (Completed)
 - Building practical SOC investigation skills through hands-on labs (completed the TryHackMe SOC Level 1 path)
 - Developing detection and alert analysis skills using Microsoft Sentinel, KQL, and security event logs.
 - Exploring cloud security monitoring and defensive security automation.
-- Learning about AI/LLM security risks, including prompt injection and sensitive information disclosure.
-- Strengthening practical SOC investigation and incident response skills through hands-on labs, including the TryHackMe SOC Level 1 path (in progress, top 15% globally)
+- Learning about AI/LLM security risks, including prompt injection and sensitive information disclosure
 
 ## 📫 Connect With Me
 
